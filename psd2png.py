@@ -1,0 +1,1 @@
+"""psd2png - 批量 PSD 转 PNG 工具"""
