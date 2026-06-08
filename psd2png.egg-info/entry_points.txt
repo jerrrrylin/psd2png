@@ -1,0 +1,2 @@
+[console_scripts]
+psd2png = psd2png:main
