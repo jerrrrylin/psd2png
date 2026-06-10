@@ -1,7 +1,0 @@
-Metadata-Version: 2.4
-Name: psd2png
-Version: 1.0.0
-Summary: 批量 PSD 转 PNG 工具，自动按款式归类
-Requires-Python: >=3.10
-Requires-Dist: psd-tools>=1.17
-Requires-Dist: Pillow>=10.0
